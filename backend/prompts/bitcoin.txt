@@ -20,7 +20,7 @@ Otros (Acontecimientos no incluidos en las anteriores.)
 Para cada noticia o publicación proporciona:
 Titular.
 Resumen en español.
-Fuente y autor.
+Fuente.
 URL original.
 Fecha de publicación.
 Categoría.
