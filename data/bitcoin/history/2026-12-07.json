@@ -1,0 +1,80 @@
+{
+  "resumen": "Durante el intervalo UTC solicitado (2026-12-06T21:01:24.264611+00:00 a 2026-12-07T21:01:24.264611+00:00) la cobertura sobre Bitcoin se concentró en: (1) movimientos técnicos y on-chain relacionados con defensas post-cuánticas (implementaciones experimentales de transacciones resistentes a ataques cuánticos y adopción inicial por mineros), (2) presión de mercado y flujos en ETFs tras advertencias sobre criptografía, (3) métricas de minería y emisión (bloques más lentos y hashprice bajo presión). Los hechos incluidos abajo están extraídos de publicaciones con fecha y hora verificables dentro del intervalo; el campo \"impacto\" es una interpretación del posible efecto en el precio/mercado (alcista, bajista o neutral), no una predicción.",
+  "noticias": [
+    {
+      "titulo": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+      "resumen": "CoinDesk informa que el equipo de Espresso Systems demostró en mainnet una forma de crear transacciones resistentes a ataques cuánticos por aproximadamente $1 en tarifas (antes estimado en $75–$200). La técnica usa cerrojos basados en hashes y opera bajo las reglas actuales de Bitcoin; los desarrolladores de Bitcoin Core siguen trabajando en propuestas de firma post-cuántica.",
+      "fuente": "CoinDesk (Tech)",
+      "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+      "fecha": "2026-12-07T13:23:00-05:00",
+      "impacto": "alcista",
+      "relevancia": 8
+    },
+    {
+      "titulo": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+      "resumen": "CoinDesk (Markets) reporta un rebote de BTC tras mínimos del fin de semana: parte del avance se atribuye a que empresas de IA restaron gravedad a hallazgos sobre criptografía. El artículo también señala grandes salidas semanales de ETFs spot (miles de millones), mostrando presión de demanda institucional durante la caída.",
+      "fuente": "CoinDesk (Markets)",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "fecha": "2026-12-07T06:41:00-05:00",
+      "impacto": "bajista",
+      "relevancia": 8
+    },
+    {
+      "titulo": "Quantum-resistant crypto transactions are already live across several blockchains",
+      "resumen": "crypto.news documenta que varias implementaciones resistentes a la computación cuántica (incluyendo la construcción de Espresso Systems) ya se han ejecutado en mainnet y que grandes pools de minería (Foundry, F2Pool, AntPool, ViaBTC) procesaron transacciones con este formato; Fireblocks también publicó su propio formato PQB con costes estimados reducidos.",
+      "fuente": "crypto.news",
+      "url": "https://crypto.news/quantum-resistant-crypto-transactions-are-already-live-across-several-blockchains/",
+      "fecha": "2026-12-07T05:31:00+00:00",
+      "impacto": "alcista",
+      "relevancia": 8
+    },
+    {
+      "titulo": "Bitcoin Mining Pools Confirmed 393 Quantum-Safe Spends, 372 of Them on Sunday",
+      "resumen": "DC Forecasts escaneó bloques y reportó 393 transacciones que usan el formato SegWit PQSB de Espresso entre el 3 y el 7 de diciembre, con 372 en una sola jornada (domingo). El patrón sugiere adopción experimental distribuida por muchos remitentes y varios pools, sin necesidad de cambios de protocolo.",
+      "fuente": "DC Forecasts",
+      "url": "https://www.dcforecasts.com/bitcoin-news/bitcoin-mining-pools-393-quantum-safe-spends/",
+      "fecha": "2026-12-07T01:06:00+00:00",
+      "impacto": "alcista",
+      "relevancia": 7
+    },
+    {
+      "titulo": "Bitcoin is creating 25 fewer BTC every day but that could change on December 12",
+      "resumen": "CryptoSlate explica que, tras el ajuste de dificultad del 27 de noviembre, la producción diaria real de BTC estuvo en torno a 424.5 BTC (≈5.7% por debajo del objetivo de 450 BTC), es decir ~25 BTC menos por día, y que un ajuste de dificultad esperado alrededor del 12 de diciembre podría normalizar la emisión.",
+      "fuente": "CryptoSlate",
+      "url": "https://cryptoslate.com/bitcoin-is-creating-25-fewer-btc-every-day-but-that-could-change-on-december-12/",
+      "fecha": "2026-12-07T10:00:00+00:00",
+      "impacto": "neutral",
+      "relevancia": 6
+    },
+    {
+      "titulo": "Bitcoin Scheduled Issuance Runs 25.5 BTC Below Target Before Dec. 12",
+      "resumen": "TokenPost resume análisis sobre la emisión programada de BTC tras el último reajuste de dificultad: la red ha estado produciendo menos BTC por día (≈25.5 BTC menos) hasta el ajuste esperado alrededor del 12 de diciembre, afectando suministro marginal a corto plazo.",
+      "fuente": "TokenPost",
+      "url": "https://www.tokenpost.com/news/technology/70345",
+      "fecha": "2026-12-07T05:08:00-05:00",
+      "impacto": "neutral",
+      "relevancia": 5
+    },
+    {
+      "titulo": "Bitcoin Quantum-Exposed Supply Falls 3.7% as Early Miner Moves $714M",
+      "resumen": "CoinDesk CC/brief informa que Galaxy Research trazó 15,400 BTC movidos por un minero temprano (recompensas de 2009–2010) y que la cantidad de BTC con claves públicas expuestas disminuyó ~3.7% la semana previa, además de que Binance habría movido grandes reservas a direcciones SegWit con claves ocultas.",
+      "fuente": "CoinDesk CC",
+      "url": "https://coindesk.cc/story/2026/12/quantum-exposed-bitcoin-supply-falls-37-as-early-miner-moves-714m",
+      "fecha": "2026-12-07T17:36:00+00:00",
+      "impacto": "alcista",
+      "relevancia": 7
+    },
+    {
+      "titulo": "Bitcoin Hashrate Holds Near 986 EH/s for Another Week",
+      "resumen": "EconoTimes reporta que el hashrate semanal promedio rondó 986 EH/s en la semana terminada el 6 de diciembre (dato de Blockchain.com), mostrando una estabilidad relativa del poder de minado pese a la presión sobre los ingresos de los mineros.",
+      "fuente": "EconoTimes",
+      "url": "https://econotimes.com/Bitcoin-Hashrate-Holds-Near-986-EH-s-for-Another-Week-1784053",
+      "fecha": "2026-12-07T05:00:00+00:00",
+      "impacto": "neutral",
+      "relevancia": 5
+    }
+  ],
+  "tweets": [],
+  "fecha": "2026-12-07",
+  "actualizado": "2026-12-07T21:01:24.264611+00:00"
+}
